@@ -139,7 +139,10 @@ public final class Locks {
         String owner = ownerOf(item);
         Tree.Node node = owner == null ? null : Tree.get().find(owner);
         ResourceLocation key = BuiltInRegistries.ITEM.getKey(item);
-        boolean hit = node != null && (node.craftOnly || (key != null && everyday(key.toString())));
+        boolean everydayItem = key != null && everyday(key.toString());
+        // Everyday items (e.g. every *potion*) are craft-only even before an owner is resolved, so
+        // Herbalist "uses" can unlock drinking without waiting on Copper Tools / Brewing.
+        boolean hit = everydayItem || (node != null && node.craftOnly);
         CRAFT_CACHE.put(item, hit);
         return hit;
     }

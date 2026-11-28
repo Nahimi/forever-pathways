@@ -153,10 +153,7 @@
     "re:(minecraft|spawn):.*_(boat|raft)",
     "re:supplementaries:jar_boat",
     "re:(quark|nomansland):.*_boat",
-    "minecraft:potion",
-    "minecraft:potion_de",
-    "minecraft:splash_potion",
-    "minecraft:lingering_potion"
+    "re:.+:.*potion.*"
   ],
   "bountyTiers": [
     "I",
@@ -6577,7 +6574,7 @@
       "cost": 6,
       "item": "legendarysurvivaloverhaul:tonic",
       "colour": "#7C9A3A",
-      "opens": "Bandages, tonics, the large canteen and the water plants that refill it. Drink, splash and lingering potions can be used here; brewing and crafting them still wait for Copper Tools and Brewing.",
+      "opens": "Bandages, tonics, the large canteen and the water plants that refill it. Every potion can be drunk, thrown or used here; brewing and crafting them still wait for their own nodes.",
       "task": null,
       "slot": null,
       "slotBonus": null,
@@ -6590,10 +6587,7 @@
         "rest:nirvana"
       ],
       "uses": [
-        "minecraft:potion",
-        "minecraft:potion_de",
-        "minecraft:splash_potion",
-        "minecraft:lingering_potion"
+        "re:.+:.*potion.*"
       ]
     },
     {

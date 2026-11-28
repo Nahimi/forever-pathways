@@ -1,5 +1,10 @@
 ﻿# Changelog
 
+## 0.43.6
+
+- Every potion item (vanilla and modded) can be used after Herbalist; crafting and brewing still wait on their
+  own nodes. Use-gated craft-only items no longer unlock from the recipe owner alone.
+
 ## 0.43.5
 
 - Bosses are killable without unlocking their eye node. The kill always awards that boss's eye; unlocking the
