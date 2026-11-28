@@ -8320,7 +8320,7 @@
       "cost": 28,
       "item": "endrem:rogue_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Rogue Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Rogue Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "kill",
         "target": "minecraft:pillager,minecraft:vindicator",
@@ -8358,7 +8358,7 @@
       "cost": 28,
       "item": "endrem:cursed_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Cursed Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Cursed Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "kill",
         "target": "minecraft:piglin_brute,minecraft:wither_skeleton",
@@ -8396,7 +8396,7 @@
       "cost": 28,
       "item": "endrem:cold_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Cold Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Cold Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "climb",
         "target": "",
@@ -8434,7 +8434,7 @@
       "cost": 28,
       "item": "endrem:old_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Old Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Old Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "kill",
         "target": "minecraft:husk",
@@ -8472,7 +8472,7 @@
       "cost": 28,
       "item": "endrem:guardian_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Guardian Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Guardian Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "fish",
         "target": "",
@@ -8518,7 +8518,7 @@
       "cost": 28,
       "item": "endrem:nether_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Nether Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed. Needs Ashlord as well.",
+      "opens": "Kill the boss for the Nether Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed. Needs Ashlord as well.",
       "task": {
         "kind": "kill",
         "target": "minecraft:ghast,minecraft:blaze",
@@ -8556,7 +8556,7 @@
       "cost": 28,
       "item": "endrem:wither_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Wither Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed. Needs Beacon as well.",
+      "opens": "Kill the boss for the Wither Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed. Needs Beacon as well.",
       "task": {
         "kind": "kill",
         "target": "minecraft:wither_skeleton",
@@ -8595,7 +8595,7 @@
       "cost": 28,
       "item": "endrem:corrupted_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Corrupted Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Corrupted Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "kill",
         "target": "minecraft:enderman",
@@ -8633,7 +8633,7 @@
       "cost": 28,
       "item": "endrem:evil_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Evil Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Evil Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "mobs",
         "target": "",
@@ -8671,7 +8671,7 @@
       "cost": 28,
       "item": "endrem:undead_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Undead Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Undead Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "kill",
         "target": "minecraft:zombie,minecraft:husk,minecraft:drowned,minecraft:skeleton,minecraft:stray,minecraft:zombie_villager",
@@ -8709,7 +8709,7 @@
       "cost": 28,
       "item": "endrem:witch_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Witch Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Witch Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "kill",
         "target": "minecraft:witch",
@@ -8747,7 +8747,7 @@
       "cost": 28,
       "item": "endrem:magical_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Magical Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Magical Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "enchant",
         "target": "",
@@ -8785,7 +8785,7 @@
       "cost": 28,
       "item": "endrem:lost_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Lost Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed. Needs Aeronautics as well.",
+      "opens": "Kill the boss for the Lost Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed. Needs Aeronautics as well.",
       "task": {
         "kind": "travel",
         "target": "",
@@ -8823,7 +8823,7 @@
       "cost": 28,
       "item": "endrem:exotic_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Exotic Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Exotic Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "swim",
         "target": "",
@@ -8861,7 +8861,7 @@
       "cost": 28,
       "item": "endrem:black_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Black Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Black Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "use",
         "target": "minecraft:cobblestone,minecraft:stone_bricks,minecraft:cobbled_deepslate",
@@ -8899,7 +8899,7 @@
       "cost": 28,
       "item": "endrem:cryptic_eye",
       "colour": "#5FB3A1",
-      "opens": "Unlocking this node gives you the Cryptic Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.",
+      "opens": "Kill the boss for the Cryptic Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.",
       "task": {
         "kind": "sleep",
         "target": "",

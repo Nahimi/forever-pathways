@@ -8,7 +8,7 @@
       "type": "patchouli:spotlight",
       "item": "endrem:cryptic_eye",
       "title": "Cryptic Eye",
-      "text": "$(bold)Unlocking this node gives you the Cryptic Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.$(br2)$(thing)28 Focal Shards$(n).$(br2)Kill Ignis.$(br)Without that boss: Sleep 60 nights."
+      "text": "$(bold)Kill the boss for the Cryptic Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.$(br2)$(thing)28 Focal Shards$(n).$(br2)Kill Ignis.$(br)Without that boss: Sleep 60 nights."
     }
   ],
   "flag": "mod:endrem"

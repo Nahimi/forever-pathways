@@ -32,12 +32,12 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
 /**
- * The eyes come from the tree and nowhere else. Each eye node names its item in "gives" and hands it to the player
- * the moment they unlock it; its task is a kill of whichever of its bosses is installed. The eyes are taken out of
- * every loot table and trade, and CraftGuard refuses their recipes. Boss drops are left alone.
+ * Each eye comes from killing its boss. The matching eye node locks use of that eye until unlocked, so the
+ * portal waits on the node while the kill itself does not. Eyes are stripped from loot and trades, and
+ * CraftGuard refuses their recipes.
  *
- * <p>An eye is easily lost (a thrown one can break), so killing the node's boss again while owning the node and
- * carrying none of its eye hands over another.
+ * <p>When no boss mod is installed and the node falls back to a non-boss task, unlocking still hands over
+ * the eye once so a pack without that boss is not stuck.
  */
 public final class BossEyes {
     private static final DeferredRegister<MapCodec<? extends IGlobalLootModifier>> MODIFIERS =
@@ -59,10 +59,10 @@ public final class BossEyes {
         MODIFIERS.register(modBus);
     }
 
-    /** Counter prefix marking that a node's item has been handed over. */
+    /** Counter prefix marking that a node's item has been handed over (fallback unlock path only). */
     public static final String GIVEN = "fpg_";
 
-    /** Items only the tree hands out. */
+    /** Items only Pathways hands out. */
     public static Set<Item> stripped() {
         if (stripped == null) {
             Set<Item> set = new HashSet<>();
@@ -77,10 +77,13 @@ public final class BossEyes {
         return stripped;
     }
 
-    /** Hands each owned node's item over once: on unlocking it, and to anyone who owned it before eyes came this way. */
+    /**
+     * Fallback only: when an eye node has no installed boss, unlock hands over the eye once. Boss-backed
+     * nodes never give on unlock — the kill does.
+     */
     public static void hand(ServerPlayer player, Tree tree, Set<String> owned) {
         for (Tree.Node node : tree.nodes) {
-            if (node.gives == null || !owned.contains(node.id)
+            if (node.gives == null || node.bossTask || !owned.contains(node.id)
                     || PlayerData.get(player, GIVEN + node.key()) != 0) {
                 continue;
             }
@@ -104,7 +107,7 @@ public final class BossEyes {
         return shown;
     }
 
-    /** A boss killed again by someone who owns its eye node and has lost the eye: another one. */
+    /** Killing an eye node's boss always awards that eye, whether or not the node is unlocked. */
     public static void onKill(LivingDeathEvent event) {
         LivingEntity dead = event.getEntity();
         Entity killer = event.getSource().getEntity();
@@ -115,20 +118,23 @@ public final class BossEyes {
         if (type == null) {
             return;
         }
+        String id = type.toString();
         for (Tree.Node node : Tree.get().nodes) {
             if (node.gives == null || !node.bossTask || !node.hasTask() || !"kill".equals(node.task.kind)
-                    || !names(node.task.target, type.toString())) {
+                    || !names(node.task.target, id)) {
                 continue;
             }
             Item item = item(node.gives);
-            if (item == Items.AIR || !Stages.has(player, node.id)
-                    || PlayerData.get(player, GIVEN + node.key()) == 0
-                    || player.getInventory().countItem(item) > 0) {
+            if (item == Items.AIR) {
                 continue;
             }
+            PlayerData.set(player, GIVEN + node.key(), 1L);
             ItemStack stack = give(player, item);
-            player.sendSystemMessage(Component.literal("Another ").append(stack.getHoverName())
-                    .append(Component.literal(", for the one you lost.")).withStyle(ChatFormatting.LIGHT_PURPLE));
+            player.sendSystemMessage(Component.literal("The ").append(stack.getHoverName())
+                    .append(Component.literal(" is yours. Unlock ").append(Component.literal(node.title)
+                            .withStyle(ChatFormatting.GOLD))
+                            .append(Component.literal(" to set it in the ancient portal.")))
+                    .withStyle(ChatFormatting.LIGHT_PURPLE));
         }
     }
 

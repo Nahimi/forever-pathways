@@ -8,7 +8,7 @@
       "type": "patchouli:spotlight",
       "item": "endrem:magical_eye",
       "title": "Magical Eye",
-      "text": "$(bold)Unlocking this node gives you the Magical Eye and lets you set it in the ancient portal. Its task is a boss kill when that boss is installed.$(br2)$(thing)28 Focal Shards$(n).$(br2)Kill Scylla.$(br)Without that boss: Enchant 100 items."
+      "text": "$(bold)Kill the boss for the Magical Eye. Unlocking this node lets you set that eye in the ancient portal. Its task is a boss kill when that boss is installed.$(br2)$(thing)28 Focal Shards$(n).$(br2)Kill Scylla.$(br)Without that boss: Enchant 100 items."
     }
   ],
   "flag": "mod:endrem"

@@ -1,5 +1,10 @@
 ﻿# Changelog
 
+## 0.43.5
+
+- Bosses are killable without unlocking their eye node. The kill always awards that boss's eye; unlocking the
+  node only lets you set the eye in the ancient portal.
+
 ## 0.43.4
 
 - Potions: drink, splash and lingering can be used after Herbalist; brewing and crafting still wait for Copper Tools / Brewing.

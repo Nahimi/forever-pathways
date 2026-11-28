@@ -337,8 +337,8 @@ public final class Tree {
         public String title = "";
         public int reward;
         /**
-         * For a node's boss task: the boss cannot be hurt until a node asking for it is reachable, so a kill is
-         * never wasted. False for a boss anyone may summon again at will, such as the Wither.
+         * Formerly blocked fighting the boss until the eye node was reachable. Unused: bosses are always
+         * fightable; the eye drops on kill and the node only unlocks portal use.
          */
         public boolean guard = true;
         /** With Dynamic Trees installed, a log-cutting task asks for this many trees felled instead. */
@@ -424,7 +424,10 @@ public final class Tree {
         public List<Task> bosses = new ArrayList<>();
         /** True once a boss from {@link #bosses} is this node's task. */
         public transient boolean bossTask;
-        /** An item handed to the player when they unlock this node: an eye. Nothing else in the game gives it. */
+        /**
+         * The eye this node unlocks for portal use. Killing its boss awards the item; unlock only lets you
+         * set it in the ancient portal. When no boss is installed, unlock still hands it over once.
+         */
         public String gives;
         public String slot;
         public Map<String, Integer> slotBonus;
