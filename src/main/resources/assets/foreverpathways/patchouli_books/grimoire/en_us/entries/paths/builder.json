@@ -8,7 +8,7 @@
       "type": "patchouli:spotlight",
       "item": "minecraft:stone_bricks",
       "title": "Builder",
-      "text": "$(bold)Stone bricks, smooth stone, cobble and stone stairs, slabs and walls, glass, natural terracotta, dyes, banners and the loom, frames, paintings, the armour stand, the mannequin and scaffolding.$(br2)$(thing)Stone Age$(n), ring 1.$(br)$(thing)5 Focal Shards$(n).$(br)After Core."
+      "text": "$(bold)Stone bricks, smooth stone, cobble and stone stairs, slabs and walls, glass, natural terracotta, dyes, banners and the loom, frames, paintings, the armour stand, the mannequin and scaffolding.$(br2)$(thing)Stone Age$(n), ring 1.$(br)$(thing)3 Focal Shards$(n).$(br)After Core."
     },
     {
       "type": "patchouli:crafting",

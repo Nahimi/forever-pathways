@@ -8,7 +8,7 @@
       "type": "patchouli:spotlight",
       "item": "minecraft:bricks",
       "title": "Brickwork",
-      "text": "$(bold)Bricks, flower pots, the bellows, and cut, smooth and chiseled sandstone of every kind.$(br2)$(thing)Iron Age$(n), ring 3.$(br)$(thing)10 Focal Shards$(n).$(br)After Polished Stone."
+      "text": "$(bold)Bricks, flower pots, decorated pots, pottery sherds and the archaeology brush, the bellows, and cut, smooth and chiseled sandstone of every kind.$(br2)$(thing)Iron Age$(n), ring 3.$(br)$(thing)6 Focal Shards$(n).$(br)After Polished Stone."
     },
     {
       "type": "patchouli:crafting",

@@ -1,19 +1,14 @@
 {
   "name": "Curiosities",
   "category": "foreverpathways:paths/survivor",
-  "icon": "minecraft:name_tag",
+  "icon": "minecraft:echo_shard",
   "sortnum": 1000,
   "pages": [
     {
       "type": "patchouli:spotlight",
-      "item": "minecraft:name_tag",
+      "item": "minecraft:echo_shard",
       "title": "Curiosities",
-      "text": "$(bold)Every vanilla item not claimed elsewhere, plus anything from a mod the tree does not know about yet.$(br2)$(thing)Ashen Age$(n), ring 10.$(br)$(thing)17 Focal Shards$(n).$(br)After Nether."
-    },
-    {
-      "type": "patchouli:crafting",
-      "recipe": "create:crafting/appliances/name_tag",
-      "text": "$(bold)Name tag"
+      "text": "$(bold)Leftover vanilla odds and ends, plus anything from a mod the tree does not know about yet. Name tags sit on Husbandry; the brush and pottery on Brickwork.$(br2)$(thing)Ashen Age$(n), ring 10.$(br)$(thing)17 Focal Shards$(n).$(br)After Nether."
     },
     {
       "type": "patchouli:text",

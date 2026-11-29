@@ -1,5 +1,11 @@
 ﻿# Changelog
 
+## 0.43.8
+
+- Name tags move to Husbandry; the archaeology brush, decorated pots and pottery sherds move to Brickwork
+  (no longer buried in Curiosities).
+- Builder path costs drop so building blocks sit well below Technician and Magician at the same rings.
+
 ## 0.43.7
 
 - Client/server boot with ProgressiveStages 3.2+: the respawn sync mixin no longer requires a
