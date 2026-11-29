@@ -58,7 +58,12 @@ public class RespawnSyncMixin {
         }
     }
 
-    @Redirect(method = "onPlayerJoin", remap = false, at = @At(value = "INVOKE", remap = false,
+    /**
+     * ProgressiveStages 3.2+ folded lock sync into the compiled snapshot and no longer calls
+     * {@code sendLockSync} from {@code onPlayerJoin}. {@code require = 0} keeps 3.1 working while
+     * ignoring a missing call on newer builds.
+     */
+    @Redirect(method = "onPlayerJoin", remap = false, require = 0, at = @At(value = "INVOKE", remap = false,
             target = "Lcom/enviouse/progressivestages/common/network/NetworkHandler;sendLockSync(Lnet/minecraft/server/level/ServerPlayer;)V"))
     private static void foreverpathways$locks(ServerPlayer player) {
         if (!Boolean.TRUE.equals(SKIP_HEAVY.get())) {

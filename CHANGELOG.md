@@ -1,5 +1,10 @@
 ﻿# Changelog
 
+## 0.43.7
+
+- Client/server boot with ProgressiveStages 3.2+: the respawn sync mixin no longer requires a
+  {@code sendLockSync} call that 3.2 removed from player join.
+
 ## 0.43.6
 
 - Every potion item (vanilla and modded) can be used after Herbalist; crafting and brewing still wait on their
